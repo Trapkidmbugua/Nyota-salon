@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nyota Salon, Kisumu</title>
+<style>
+  /* 1. COLOURS: change these to restyle the whole page */
+  :root {
+    --bg: #f6f3fa;
+    --text: #24132f;
+    --brand: #5b2a86;
+    --on-brand: #ffffff;
+    --line: #cdbddc;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      color-scheme: dark;
+      --bg: #1b1024;
+      --text: #f1e9f7;
+      --brand: #c9a0ec;
+      --on-brand: #1b1024;
+      --line: #4a3560;
+    }
+  }
+
+  /* 2. LAYOUT */
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: "Trebuchet MS", Verdana, sans-serif;
+    line-height: 1.5;
+  }
+  header {
+    background: var(--brand);
+    color: var(--on-brand);
+    padding: 48px 24px 56px;
+    border-radius: 0 0 50% 50% / 0 0 40px 40px; /* curved bottom */
+    text-align: center;
+  }
+  h1 { font: 2.6rem/1.1 Georgia, serif; margin: 0 0 8px; }
+  h2 { font: 1.6rem Georgia, serif; margin: 32px 0 8px; }
+  header p { margin: 0; }
+  main { max-width: 480px; margin: 0 auto; padding: 0 24px 120px; }
+
+  /* 3. PRICE LIST: service on the left, price on the right */
+  ul { list-style: none; padding: 0; margin: 0; }
+  li {
+    display: flex;
+    justify-content: space-between;
+    gap: 16px;
+    padding: 14px 0;
+    border-bottom: 1px dotted var(--line);
+  }
+  li strong { white-space: nowrap; }
+
+  /* 4. WHATSAPP BUTTON: stays at the bottom of the screen */
+  .whatsapp {
+    position: fixed;
+    left: 24px;
+    right: 24px;
+    bottom: 16px;
+    max-width: 432px;
+    margin: 0 auto;
+    padding: 16px;
+    border-radius: 40px;
+    background: #0b6e4f;
+    color: #ffffff;
+    text-align: center;
+    text-decoration: none;
+    font-weight: bold;
+  }
+  .whatsapp:focus-visible { outline: 3px solid var(--text); outline-offset: 3px; }
+</style>
+</head>
+<body>
+
+<header>
+  <h1>Nyota Salon</h1>
+  <p>Hair, nails and beauty in Kisumu</p>
+</header>
+
+<main>
+  <h2>Services and prices</h2>
+  <ul>
+    <li><span>Wash and blow-dry</span><strong>KSh 400</strong></li>
+    <li><span>Cornrows</span><strong>from KSh 500</strong></li>
+    <li><span>Knotless braids</span><strong>from KSh 1,500</strong></li>
+    <li><span>Manicure</span><strong>KSh 500</strong></li>
+    <li><span>Pedicure</span><strong>KSh 700</strong></li>
+  </ul>
+
+  <h2>Visit us</h2>
+  <p>Add your street and building here.<br>Open Monday to Saturday, 8am to 7pm.</p>
+</main>
+
+<!-- Replace 254XXXXXXXXX with the salon's number: 254, then the number without the first 0 -->
+<a class="whatsapp" href="https://wa.me/254XXXXXXXXX?text=Hi%20Nyota%20Salon%2C%20I%20would%20like%20to%20book.">Book on WhatsApp</a>
+
+</body>
+</html>
